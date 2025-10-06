@@ -1,0 +1,9 @@
+n1 - Herança + Polimorfismo ( o valor de entrega vai mudar de acordo com o veiculo )
+n2 - Creio que seja factory
+n3 - Observer
+
+n4 - Decorator, pois ele ja tem as função pronta só precisar atribuir igual o cafe  com leite
+por exemplo se for prototype vc pode adicioar atributos mais não criar função
+
+n5 - Esse é o protype ( É possivel criar currículos, propostas comerciais, relatórios, cada usuario pode criar uma copia
+com base nisso é colocar seus atributos, trocar fonte, cor, nome....)

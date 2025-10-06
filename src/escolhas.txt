@@ -1,0 +1,20 @@
+N1 - Herança + Polimorfismo
+N2 - Factory
+N3 - Observer
+N4 - Decorator 
+N5 - Prototype
+
+1: Para o numero 1, foi usado herança para compartilhar atributos comuns entre os diferentes tipos de transporte (terrestre, marítima, aérea), terrestre tem valores iguais ao transporte porem tem um diferencial, o calculo total do valor da entrega, varia de acordo com o método de transporte, para calcular o valor de uma entrega terrestre é diferente da marítima ou da aérea. 
+O polimorfismo é para cada informação destintas, permitindo que cada class, implemente sua própria lógica, sobrescrevendo a função "calcularTarifas" usando o @override.
+
+2: Foi criada uma interface Pagamento para definir um ponto comum entre os métodos de pagamento, o padrão Factory foi utilizado para a criação dos objetos 
+(Pix, Boleto, CartaoCredito), permitindo instanciar dinamicamente a classe correta.
+
+3: Qualquer mudança nas noticias precisa gerar uma notificação, o pattern que mais se encaixa é o Observer, onde cada alteração será registrada e informada. 
+Todos os seus observadores/leitores são notificados e atualizados.
+
+4: Inicialmente o relatório começa apenas com a lista de pedidos, conforme a necessidade vai acrescentando informações, eu fiquei um pouco em duvida se era prototype ou 
+decorator. Com base no material da aula cheguei a conclusão que era melhor usar o decorator, criando um objeto inicial, com cada classe de "decoração" adicionando funcionalidades ao relatório, como os gráficos, estáticas de faturamento e exportação de pdf.
+
+5: Nessa atividade criamos um documento (currículos, propostas comerciais, relatórios), podendo personalizar para cada cliente, a escolha do prototype foi exatamente por isso.
+Podendo criar um objeto original e gerar copias dele para poder modificar, sem precisar recriar toda a estrutura do documento.
